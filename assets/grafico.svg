@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img">
+<rect width="900" height="420" rx="24" fill="#0a0f14"/>
+<text x="36" y="52" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#eef6f2">ARA 1516 — factor points (demo)</text>
+<text x="36" y="114" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">payment_history</text>
+<rect x="300" y="92" width="520.0" height="30" rx="15" fill="#34d399"/>
+<text x="832.0" y="114" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#34d399">322.00</text>
+<text x="36" y="176" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">utilization</text>
+<rect x="300" y="154" width="261.6" height="30" rx="15" fill="#34d399"/>
+<text x="573.6" y="176" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#34d399">162.00</text>
+<text x="36" y="238" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">credit_age</text>
+<rect x="300" y="216" width="145.3" height="30" rx="15" fill="#34d399"/>
+<text x="457.3" y="238" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#34d399">90.00</text>
+<text x="36" y="300" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">account_mix</text>
+<rect x="300" y="278" width="96.9" height="30" rx="15" fill="#34d399"/>
+<text x="408.9" y="300" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#34d399">60.00</text>
+<text x="36" y="362" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">inquiries</text>
+<rect x="300" y="340" width="107.7" height="30" rx="15" fill="#34d399"/>
+<text x="419.7" y="362" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#34d399">66.67</text>
+</svg>
